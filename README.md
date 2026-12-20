@@ -1,6 +1,6 @@
 # Real-Time E2E Cloud CDC Lakehouse (GCP + Go + Databricks)
 
-[![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-brightgreen?style=for-the-badge)](https://google.com)
+[![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-brightgreen?style=for-the-badge)](https://datastudio.google.com/reporting/3590c20a-ec1b-4c0e-8315-dc75928a8195/page/b9RFG)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white&style=for-the-badge)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=for-the-badge)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white&style=for-the-badge)
